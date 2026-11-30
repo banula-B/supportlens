@@ -1,3 +1,4 @@
+import logging
 from pathlib import Path
 from fastapi.responses import FileResponse
 from contextlib import asynccontextmanager
@@ -16,6 +17,9 @@ from pydantic import BaseModel, Field, field_validator
 from answer_generator import Answer
 from service import SupportLensService
 from conversation import ChatMessage, MAX_HISTORY_MESSAGES
+
+
+logger = logging.getLogger(__name__)
 
 
 class AskRequest(BaseModel):
@@ -118,7 +122,31 @@ def ask(payload: AskRequest, request: Request):
             ],
         )
 
-    except RateLimitError:
+    except RateLimitError as error:
+        rate_limit_header_names = (
+            "retry-after",
+            "x-ratelimit-limit-requests",
+            "x-ratelimit-remaining-requests",
+            "x-ratelimit-reset-requests",
+            "x-ratelimit-limit-tokens",
+            "x-ratelimit-remaining-tokens",
+            "x-ratelimit-reset-tokens",
+        )
+
+        rate_limit_headers = {
+            name: error.response.headers.get(name)
+            for name in rate_limit_header_names
+            if error.response.headers.get(name) is not None
+        }
+
+        logger.warning(
+            "Groq rate limit reached. "
+            "Message: %s | Request ID: %s | Headers: %s",
+            error.message,
+            getattr(error, "request_id", None),
+            rate_limit_headers,
+        )
+
         raise HTTPException(
             status_code=429,
             detail="The model provider's request quota was exceeded.",
