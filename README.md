@@ -4,7 +4,11 @@
 
 SupportLens answers questions from a small technical-support knowledge base. It combines BM25 and semantic search, generates answers with document citations, and checks answered drafts against their cited evidence before displaying them. It can ask for clarification or report insufficient evidence instead of guessing.
 
-**Status:** working local prototype. Browser chat, FastAPI endpoints, bounded conversation memory, and citation verification are implemented. A larger evaluation set, real-document ingestion, and deployment remain future work.
+**Status:** completed local portfolio prototype. Browser chat, FastAPI endpoints,
+hybrid retrieval, citation validation, model-based claim verification, bounded
+conversation history, and automated conversation evaluation are implemented.
+The project has been tested locally. Real-document ingestion, production
+deployment, and broader independent evaluation remain future work.
 
 ## Example conversation
 
@@ -167,6 +171,32 @@ If claim verification rejects a draft, the service returns `withheld: true`, `an
 ## Evaluation so far
 
 These are **development checks on a small, manually authored dataset**, not a held-out benchmark or an estimate of production accuracy.
+### Conversation evaluation
+
+The conversation regression dataset contains eight scenarios and 15 turns.
+It covers clarification, account follow-ups, topic switching, misleading
+conversation history, and insufficient evidence.
+
+The evaluation runner checks response statuses, citation structure, expected
+source overlap, display-gate behaviour, conversation history, and processing
+errors. It saves detailed JSON results and a summary for each run.
+
+Latest development run:
+
+- Planned turns: 15
+- Completed responses: 4
+- Automated contract passes: 4/4 completed responses
+- Processing errors: 1 (HTTP 429 from the hosted model provider)
+- Unattempted turns: 10
+- Human accuracy review: pending
+
+This is an interrupted development run, not a completed 15-turn evaluation.
+Automated contract passes do not establish factual accuracy.
+
+The offline test suite contains 12 tests and passes:
+
+```powershell
+python -m unittest discover -s tests -v
 
 ### Retrieval
 
