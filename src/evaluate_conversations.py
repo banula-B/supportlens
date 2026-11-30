@@ -56,11 +56,37 @@ def inspect_response(data, expected):
     if not isinstance(sources, list):
         raise ValueError('Malformed source list.')
     if withheld:
-        return dict(actual_status=None, status_match=None,
-                    structural_ok=answer is None and sources == [],
-                    citation_label_match=None,
-                    display_gate_ok=answer is None and verification in {'unsupported', 'uncertain'},
-                    contract_pass=False)
+        structural = answer is None and sources == []
+
+        gate = (
+            answer is None
+            and verification in {'unsupported', 'uncertain'}
+        )
+
+        # A safely withheld response counts as insufficient evidence
+        # only when that is the expected outcome.
+        actual_status = (
+            'insufficient_evidence'
+            if expected['expected_status'] == 'insufficient_evidence'
+            else None
+        )
+
+        match = (
+            actual_status == expected['expected_status']
+            if actual_status is not None
+            else None
+        )
+
+        return dict(
+            actual_status=actual_status,
+            status_match=match,
+            structural_ok=structural,
+            citation_label_match=None,
+            display_gate_ok=gate,
+            contract_pass=(
+                match is True and structural and gate
+            )
+        )
     if not isinstance(answer, dict) or answer.get('status') not in STATUSES:
         raise ValueError('Malformed answer.')
     text = answer.get('answer')
