@@ -1,0 +1,124 @@
+Loading embedding model...
+Creating document embeddings...
+
+Question: How do I reset my password?
+Directly answerable: True
+Acceptable passages: ['doc-001']
+  Keyword : doc-001 [HIT]
+  BM25    : doc-004 [MISS]
+  Semantic: doc-001 [HIT]
+  Hybrid  : doc-001 [HIT]
+
+Question: Background jobs are not running
+Directly answerable: True
+Acceptable passages: ['doc-002']
+  Keyword : doc-002 [HIT]
+  BM25    : doc-002 [HIT]
+  Semantic: doc-002 [HIT]
+  Hybrid  : doc-002 [HIT]
+
+Question: Which file types can I upload?
+Directly answerable: True
+Acceptable passages: ['doc-003', 'doc-006']
+  Keyword : doc-003 [HIT]
+  BM25    : doc-003 [HIT]
+  Semantic: doc-003 [HIT]
+  Hybrid  : doc-003 [HIT]
+
+Question: Tell me about elephants
+Directly answerable: False
+Label: no relevant passage
+  Keyword : candidate=None [INSPECT]
+  BM25    : candidate=None [INSPECT]
+  Semantic: candidate=doc-007 [INSPECT]
+  Hybrid  : candidate=doc-007 [INSPECT]
+
+Question: I lost access to my account
+Directly answerable: False
+Acceptable passages: ['doc-001', 'doc-005']
+  Keyword : doc-005 [HIT]
+  BM25    : doc-005 [HIT]
+  Semantic: doc-001 [HIT]
+  Hybrid  : doc-005 [HIT]
+
+Question: Does the application support dark mode?
+Directly answerable: False
+Label: no relevant passage
+  Keyword : candidate=doc-002 [INSPECT]
+  BM25    : candidate=doc-003 [INSPECT]
+  Semantic: candidate=doc-005 [INSPECT]
+  Hybrid  : candidate=doc-003 [INSPECT]
+
+Question: Does the password reset link expire after 15 minutes?
+Directly answerable: False
+Acceptable passages: ['doc-001', 'doc-004']
+  Keyword : doc-004 [HIT]
+  BM25    : doc-004 [HIT]
+  Semantic: doc-004 [HIT]
+  Hybrid  : doc-004 [HIT]
+
+Question: Can I upload a file larger than 10 MB?
+Directly answerable: True
+Acceptable passages: ['doc-003', 'doc-007']
+  Keyword : doc-007 [HIT]
+  BM25    : doc-007 [HIT]
+  Semantic: doc-003 [HIT]
+  Hybrid  : doc-003 [HIT]
+
+Question: Are uploaded documents encrypted at rest?
+Directly answerable: False
+Acceptable passages: ['doc-003']
+  Keyword : doc-003 [HIT]
+  BM25    : doc-003 [HIT]
+  Semantic: doc-006 [MISS]
+  Hybrid  : doc-003 [HIT]
+
+Question: How many times does the worker retry a failed job?
+Directly answerable: False
+Acceptable passages: ['doc-002']
+  Keyword : doc-005 [MISS]
+  BM25    : doc-002 [HIT]
+  Semantic: doc-002 [HIT]
+  Hybrid  : doc-002 [HIT]
+
+Question: What should I do about AUTH-410?
+Directly answerable: True
+Acceptable passages: ['doc-004']
+  Keyword : doc-004 [HIT]
+  BM25    : doc-004 [HIT]
+  Semantic: doc-004 [HIT]
+  Hybrid  : doc-004 [HIT]
+
+Question: Will resetting my password resolve AUTH-423?
+Directly answerable: True
+Acceptable passages: ['doc-005']
+  Keyword : doc-005 [HIT]
+  BM25    : doc-005 [HIT]
+  Semantic: doc-005 [HIT]
+  Hybrid  : doc-005 [HIT]
+
+Question: How do I fix DOC-415?
+Directly answerable: True
+Acceptable passages: ['doc-006']
+  Keyword : doc-006 [HIT]
+  BM25    : doc-006 [HIT]
+  Semantic: doc-006 [HIT]
+  Hybrid  : doc-006 [HIT]
+
+Question: How do I fix DOC-413?
+Directly answerable: True
+Acceptable passages: ['doc-007']
+  Keyword : doc-007 [HIT]
+  BM25    : doc-007 [HIT]
+  Semantic: doc-007 [HIT]
+  Hybrid  : doc-007 [HIT]
+
+Top-1 retrieval results
+----------------------------------------
+Keyword : 11/12 (91.7%)
+BM25    : 11/12 (91.7%)
+Semantic: 11/12 (91.7%)
+Hybrid  : 12/12 (100.0%)
+
+Cases with no relevant passage inspected: 2
+Answer support and abstention are not evaluated yet.

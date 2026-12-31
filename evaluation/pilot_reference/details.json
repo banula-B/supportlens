@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "C01",
+    "kind": "control",
+    "gold": "doc-001",
+    "distractor": "",
+    "question": "Which email address should I enter to get a reset link?",
+    "rankings": {
+      "bm25": [
+        "doc-001",
+        "doc-004"
+      ],
+      "semantic": [
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-002",
+        "doc-003",
+        "doc-007"
+      ],
+      "rrf": [
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-002",
+        "doc-003",
+        "doc-007"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03225806451612903,
+      0.015873015873015872,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "C02",
+    "kind": "control",
+    "gold": "doc-002",
+    "distractor": "",
+    "question": "Where should I check the queue name for stalled background jobs?",
+    "rankings": {
+      "bm25": [
+        "doc-002"
+      ],
+      "semantic": [
+        "doc-002",
+        "doc-007",
+        "doc-003",
+        "doc-005",
+        "doc-006",
+        "doc-004",
+        "doc-001"
+      ],
+      "rrf": [
+        "doc-002",
+        "doc-007",
+        "doc-003",
+        "doc-005",
+        "doc-006",
+        "doc-004",
+        "doc-001"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "C03",
+    "kind": "control",
+    "gold": "doc-003",
+    "distractor": "",
+    "question": "Which page has the Upload button?",
+    "rankings": {
+      "bm25": [
+        "doc-004",
+        "doc-003",
+        "doc-006",
+        "doc-001"
+      ],
+      "semantic": [
+        "doc-003",
+        "doc-007",
+        "doc-006",
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-002"
+      ],
+      "rrf": [
+        "doc-003",
+        "doc-004",
+        "doc-006",
+        "doc-001",
+        "doc-007",
+        "doc-005",
+        "doc-002"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 2,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": true,
+    "top_tie": false,
+    "scores": [
+      0.03252247488101534,
+      0.032018442622950824,
+      0.031746031746031744,
+      0.031009615384615385,
+      0.016129032258064516,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "C04",
+    "kind": "control",
+    "gold": "doc-004",
+    "distractor": "",
+    "question": "What does AUTH-410 mean?",
+    "rankings": {
+      "bm25": [
+        "doc-004",
+        "doc-005",
+        "doc-006"
+      ],
+      "semantic": [
+        "doc-004",
+        "doc-005",
+        "doc-001",
+        "doc-007",
+        "doc-006",
+        "doc-003",
+        "doc-002"
+      ],
+      "rrf": [
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-001",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03225806451612903,
+      0.03125763125763126,
+      0.015873015873015872,
+      0.015625,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "C05",
+    "kind": "control",
+    "gold": "doc-005",
+    "distractor": "",
+    "question": "Who can unlock a locked account?",
+    "rankings": {
+      "bm25": [
+        "doc-005"
+      ],
+      "semantic": [
+        "doc-005",
+        "doc-001",
+        "doc-004",
+        "doc-002",
+        "doc-007",
+        "doc-006",
+        "doc-003"
+      ],
+      "rrf": [
+        "doc-005",
+        "doc-001",
+        "doc-004",
+        "doc-002",
+        "doc-007",
+        "doc-006",
+        "doc-003"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "C06",
+    "kind": "control",
+    "gold": "doc-006",
+    "distractor": "",
+    "question": "What does DOC-415 indicate?",
+    "rankings": {
+      "bm25": [
+        "doc-006",
+        "doc-007",
+        "doc-005",
+        "doc-004"
+      ],
+      "semantic": [
+        "doc-006",
+        "doc-007",
+        "doc-004",
+        "doc-005",
+        "doc-003",
+        "doc-002",
+        "doc-001"
+      ],
+      "rrf": [
+        "doc-006",
+        "doc-007",
+        "doc-004",
+        "doc-005",
+        "doc-003",
+        "doc-002",
+        "doc-001"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03225806451612903,
+      0.03149801587301587,
+      0.03149801587301587,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "C07",
+    "kind": "control",
+    "gold": "doc-007",
+    "distractor": "",
+    "question": "What should I do with an oversized upload to resolve DOC-413?",
+    "rankings": {
+      "bm25": [
+        "doc-007",
+        "doc-006",
+        "doc-003"
+      ],
+      "semantic": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ],
+      "rrf": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03200204813108039,
+      0.03200204813108039,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N01",
+    "kind": "near",
+    "gold": "doc-005",
+    "distractor": "doc-001",
+    "question": "I already reset my password but AUTH-423 remains. Who can help?",
+    "rankings": {
+      "bm25": [
+        "doc-005",
+        "doc-004",
+        "doc-001"
+      ],
+      "semantic": [
+        "doc-005",
+        "doc-001",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ],
+      "rrf": [
+        "doc-005",
+        "doc-001",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03200204813108039,
+      0.03200204813108039,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N02",
+    "kind": "near",
+    "gold": "doc-004",
+    "distractor": "doc-005",
+    "question": "My account isn't locked. What does AUTH-410 on the email link indicate?",
+    "rankings": {
+      "bm25": [
+        "doc-005",
+        "doc-004",
+        "doc-001",
+        "doc-006"
+      ],
+      "semantic": [
+        "doc-004",
+        "doc-005",
+        "doc-001",
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ],
+      "rrf": [
+        "doc-004",
+        "doc-005",
+        "doc-001",
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 2,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": true,
+    "top_tie": true,
+    "scores": [
+      0.03252247488101534,
+      0.03252247488101534,
+      0.031746031746031744,
+      0.03125,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N03",
+    "kind": "near",
+    "gold": "doc-007",
+    "distractor": "doc-006",
+    "question": "My document is already a PDF. What should I do about DOC-413?",
+    "rankings": {
+      "bm25": [
+        "doc-007",
+        "doc-006",
+        "doc-003"
+      ],
+      "semantic": [
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ],
+      "rrf": [
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 2,
+      "rrf": 2
+    },
+    "disagreement": true,
+    "top_tie": true,
+    "scores": [
+      0.03252247488101534,
+      0.03252247488101534,
+      0.031746031746031744,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N04",
+    "kind": "near",
+    "gold": "doc-006",
+    "distractor": "doc-007",
+    "question": "My file is under 10 MB but DOC-415 appears. Will changing the extension work?",
+    "rankings": {
+      "bm25": [
+        "doc-006",
+        "doc-007",
+        "doc-003"
+      ],
+      "semantic": [
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ],
+      "rrf": [
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03225806451612903,
+      0.031746031746031744,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N05",
+    "kind": "near",
+    "gold": "doc-001",
+    "distractor": "doc-004",
+    "question": "I haven't received an expired link. Which address do I enter for my first password reset?",
+    "rankings": {
+      "bm25": [
+        "doc-001",
+        "doc-004",
+        "doc-005"
+      ],
+      "semantic": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-006",
+        "doc-003",
+        "doc-002",
+        "doc-007"
+      ],
+      "rrf": [
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-003",
+        "doc-002",
+        "doc-007"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 2,
+      "rrf": 1
+    },
+    "disagreement": true,
+    "top_tie": true,
+    "scores": [
+      0.03252247488101534,
+      0.03252247488101534,
+      0.031746031746031744,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N06",
+    "kind": "near",
+    "gold": "doc-002",
+    "distractor": "doc-003",
+    "question": "My PDF uploaded successfully but background jobs stopped. What should the worker connect to?",
+    "rankings": {
+      "bm25": [
+        "doc-002",
+        "doc-006",
+        "doc-003",
+        "doc-007"
+      ],
+      "semantic": [
+        "doc-002",
+        "doc-003",
+        "doc-007",
+        "doc-006",
+        "doc-005",
+        "doc-004",
+        "doc-001"
+      ],
+      "rrf": [
+        "doc-002",
+        "doc-003",
+        "doc-006",
+        "doc-007",
+        "doc-005",
+        "doc-004",
+        "doc-001"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03200204813108039,
+      0.031754032258064516,
+      0.03149801587301587,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N07",
+    "kind": "near",
+    "gold": "doc-003",
+    "distractor": "doc-006",
+    "question": "I converted the document to TXT. Where do I click Upload now?",
+    "rankings": {
+      "bm25": [
+        "doc-006",
+        "doc-003",
+        "doc-007"
+      ],
+      "semantic": [
+        "doc-003",
+        "doc-006",
+        "doc-007",
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-002"
+      ],
+      "rrf": [
+        "doc-003",
+        "doc-006",
+        "doc-007",
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-002"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 2,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": true,
+    "top_tie": true,
+    "scores": [
+      0.03252247488101534,
+      0.03252247488101534,
+      0.031746031746031744,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N08",
+    "kind": "near",
+    "gold": "doc-005",
+    "distractor": "doc-004",
+    "question": "The reset link still works but repeated login failures locked me out. Will a new password unlock me?",
+    "rankings": {
+      "bm25": [
+        "doc-005",
+        "doc-004",
+        "doc-001"
+      ],
+      "semantic": [
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ],
+      "rrf": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 3,
+      "rrf": 2
+    },
+    "disagreement": true,
+    "top_tie": true,
+    "scores": [
+      0.032266458495966696,
+      0.032266458495966696,
+      0.03225806451612903,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N09",
+    "kind": "near",
+    "gold": "doc-004",
+    "distractor": "doc-001",
+    "question": "I remember my password. Why does an old reset URL show AUTH-410?",
+    "rankings": {
+      "bm25": [
+        "doc-004",
+        "doc-005",
+        "doc-001",
+        "doc-006"
+      ],
+      "semantic": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ],
+      "rrf": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03200204813108039,
+      0.03200204813108039,
+      0.03125,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N10",
+    "kind": "near",
+    "gold": "doc-006",
+    "distractor": "doc-003",
+    "question": "I renamed my spreadsheet to PDF before upload. Is that enough to convert it?",
+    "rankings": {
+      "bm25": [
+        "doc-006",
+        "doc-002",
+        "doc-003",
+        "doc-007"
+      ],
+      "semantic": [
+        "doc-006",
+        "doc-003",
+        "doc-007",
+        "doc-001",
+        "doc-002",
+        "doc-005",
+        "doc-004"
+      ],
+      "rrf": [
+        "doc-006",
+        "doc-003",
+        "doc-002",
+        "doc-007",
+        "doc-001",
+        "doc-005",
+        "doc-004"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03200204813108039,
+      0.0315136476426799,
+      0.03149801587301587,
+      0.015625,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N11",
+    "kind": "near",
+    "gold": "doc-007",
+    "distractor": "doc-003",
+    "question": "The Documents page accepted my smaller TXT files. How do I fix DOC-413 on the big one?",
+    "rankings": {
+      "bm25": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-001",
+        "doc-004"
+      ],
+      "semantic": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-005",
+        "doc-004",
+        "doc-002",
+        "doc-001"
+      ],
+      "rrf": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-002"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03225806451612903,
+      0.031746031746031744,
+      0.03076923076923077,
+      0.03055037313432836,
+      0.015625,
+      0.015151515151515152
+    ]
+  },
+  {
+    "id": "N12",
+    "kind": "near",
+    "gold": "doc-002",
+    "distractor": "doc-005",
+    "question": "Users can log in again but jobs are idle. Which queue setting should match?",
+    "rankings": {
+      "bm25": [
+        "doc-002",
+        "doc-001",
+        "doc-006",
+        "doc-007"
+      ],
+      "semantic": [
+        "doc-002",
+        "doc-005",
+        "doc-004",
+        "doc-001",
+        "doc-007",
+        "doc-006",
+        "doc-003"
+      ],
+      "rrf": [
+        "doc-002",
+        "doc-001",
+        "doc-006",
+        "doc-007",
+        "doc-005",
+        "doc-004",
+        "doc-003"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 1,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.031754032258064516,
+      0.031024531024531024,
+      0.031009615384615385,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N13",
+    "kind": "near",
+    "gold": "doc-003",
+    "distractor": "doc-007",
+    "question": "Before uploading a 9 MB document where do I find the upload control?",
+    "rankings": {
+      "bm25": [
+        "doc-007",
+        "doc-006",
+        "doc-003"
+      ],
+      "semantic": [
+        "doc-003",
+        "doc-007",
+        "doc-006",
+        "doc-002",
+        "doc-004",
+        "doc-001",
+        "doc-005"
+      ],
+      "rrf": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-002",
+        "doc-004",
+        "doc-001",
+        "doc-005"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 3,
+      "semantic": 1,
+      "rrf": 2
+    },
+    "disagreement": true,
+    "top_tie": false,
+    "scores": [
+      0.03252247488101534,
+      0.032266458495966696,
+      0.03200204813108039,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "N14",
+    "kind": "near",
+    "gold": "doc-001",
+    "distractor": "doc-005",
+    "question": "My account isn't locked. I forgot my password. Which email should I use for recovery?",
+    "rankings": {
+      "bm25": [
+        "doc-005",
+        "doc-001",
+        "doc-004"
+      ],
+      "semantic": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ],
+      "rrf": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ]
+    },
+    "gold_rank": {
+      "bm25": 2,
+      "semantic": 1,
+      "rrf": 1
+    },
+    "disagreement": true,
+    "top_tie": true,
+    "scores": [
+      0.03252247488101534,
+      0.03252247488101534,
+      0.031746031746031744,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "A01",
+    "kind": "clarify",
+    "gold": "",
+    "distractor": "",
+    "question": "It expired. What should I do?",
+    "rankings": {
+      "bm25": [
+        "doc-004"
+      ],
+      "semantic": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ],
+      "rrf": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ]
+    },
+    "gold_rank": {
+      "bm25": null,
+      "semantic": null,
+      "rrf": null
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "A02",
+    "kind": "clarify",
+    "gold": "",
+    "distractor": "",
+    "question": "The upload failed. How do I fix it?",
+    "rankings": {
+      "bm25": [
+        "doc-005",
+        "doc-003",
+        "doc-006"
+      ],
+      "semantic": [
+        "doc-007",
+        "doc-006",
+        "doc-003",
+        "doc-005",
+        "doc-001",
+        "doc-004",
+        "doc-002"
+      ],
+      "rrf": [
+        "doc-005",
+        "doc-003",
+        "doc-006",
+        "doc-007",
+        "doc-001",
+        "doc-004",
+        "doc-002"
+      ]
+    },
+    "gold_rank": {
+      "bm25": null,
+      "semantic": null,
+      "rrf": null
+    },
+    "disagreement": true,
+    "top_tie": false,
+    "scores": [
+      0.032018442622950824,
+      0.03200204813108039,
+      0.03200204813108039,
+      0.01639344262295082,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "A03",
+    "kind": "clarify",
+    "gold": "",
+    "distractor": "",
+    "question": "I can't get in. What next?",
+    "rankings": {
+      "bm25": [],
+      "semantic": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-007",
+        "doc-002",
+        "doc-006",
+        "doc-003"
+      ],
+      "rrf": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-007",
+        "doc-002",
+        "doc-006",
+        "doc-003"
+      ]
+    },
+    "gold_rank": {
+      "bm25": null,
+      "semantic": null,
+      "rrf": null
+    },
+    "disagreement": null,
+    "top_tie": false,
+    "scores": [
+      0.01639344262295082,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "U01",
+    "kind": "insufficient",
+    "gold": "",
+    "distractor": "doc-005",
+    "question": "How many attempts trigger AUTH-423?",
+    "rankings": {
+      "bm25": [
+        "doc-005",
+        "doc-004"
+      ],
+      "semantic": [
+        "doc-005",
+        "doc-004",
+        "doc-007",
+        "doc-001",
+        "doc-006",
+        "doc-002",
+        "doc-003"
+      ],
+      "rrf": [
+        "doc-005",
+        "doc-004",
+        "doc-007",
+        "doc-001",
+        "doc-006",
+        "doc-002",
+        "doc-003"
+      ]
+    },
+    "gold_rank": {
+      "bm25": null,
+      "semantic": null,
+      "rrf": null
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03225806451612903,
+      0.015873015873015872,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "U02",
+    "kind": "insufficient",
+    "gold": "",
+    "distractor": "doc-004",
+    "question": "Is a password link valid for exactly one hour?",
+    "rankings": {
+      "bm25": [
+        "doc-004",
+        "doc-001",
+        "doc-005"
+      ],
+      "semantic": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-002"
+      ],
+      "rrf": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-002"
+      ]
+    },
+    "gold_rank": {
+      "bm25": null,
+      "semantic": null,
+      "rrf": null
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03225806451612903,
+      0.031746031746031744,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "U03",
+    "kind": "insufficient",
+    "gold": "",
+    "distractor": "doc-003",
+    "question": "How long are uploaded PDFs retained?",
+    "rankings": {
+      "bm25": [
+        "doc-006",
+        "doc-007"
+      ],
+      "semantic": [
+        "doc-003",
+        "doc-007",
+        "doc-006",
+        "doc-004",
+        "doc-002",
+        "doc-005",
+        "doc-001"
+      ],
+      "rrf": [
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-002",
+        "doc-005",
+        "doc-001"
+      ]
+    },
+    "gold_rank": {
+      "bm25": null,
+      "semantic": null,
+      "rrf": null
+    },
+    "disagreement": true,
+    "top_tie": false,
+    "scores": [
+      0.032266458495966696,
+      0.03225806451612903,
+      0.01639344262295082,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "U04",
+    "kind": "insufficient",
+    "gold": "",
+    "distractor": "doc-002",
+    "question": "How many workers can connect to Redis simultaneously?",
+    "rankings": {
+      "bm25": [
+        "doc-002"
+      ],
+      "semantic": [
+        "doc-002",
+        "doc-005",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-001",
+        "doc-006"
+      ],
+      "rrf": [
+        "doc-002",
+        "doc-005",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-001",
+        "doc-006"
+      ]
+    },
+    "gold_rank": {
+      "bm25": null,
+      "semantic": null,
+      "rrf": null
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  },
+  {
+    "id": "U05",
+    "kind": "insufficient",
+    "gold": "",
+    "distractor": "doc-007",
+    "question": "Is the 10 MB upload cap higher for paid users?",
+    "rankings": {
+      "bm25": [
+        "doc-003",
+        "doc-007",
+        "doc-006"
+      ],
+      "semantic": [
+        "doc-003",
+        "doc-007",
+        "doc-006",
+        "doc-005",
+        "doc-004",
+        "doc-002",
+        "doc-001"
+      ],
+      "rrf": [
+        "doc-003",
+        "doc-007",
+        "doc-006",
+        "doc-005",
+        "doc-004",
+        "doc-002",
+        "doc-001"
+      ]
+    },
+    "gold_rank": {
+      "bm25": null,
+      "semantic": null,
+      "rrf": null
+    },
+    "disagreement": false,
+    "top_tie": false,
+    "scores": [
+      0.03278688524590164,
+      0.03225806451612903,
+      0.031746031746031744,
+      0.015625,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.014925373134328358
+    ]
+  }
+]
