@@ -1,0 +1,104 @@
+{
+  "total": 21,
+  "excluded": 8,
+  "disagreements": 8,
+  "near": 14,
+  "bm25_percent": {
+    "0": {
+      "hits": 18,
+      "top3": 21,
+      "mrr10": 0.9206,
+      "disagreements": 5,
+      "near": 11,
+      "gained": [
+        "N13"
+      ],
+      "lost": [
+        "N05"
+      ]
+    },
+    "25": {
+      "hits": 18,
+      "top3": 21,
+      "mrr10": 0.9206,
+      "disagreements": 5,
+      "near": 11,
+      "gained": [
+        "N13"
+      ],
+      "lost": [
+        "N05"
+      ]
+    },
+    "40": {
+      "hits": 17,
+      "top3": 21,
+      "mrr10": 0.8968,
+      "disagreements": 4,
+      "near": 10,
+      "gained": [],
+      "lost": [
+        "N05"
+      ]
+    },
+    "50": {
+      "hits": 18,
+      "top3": 21,
+      "mrr10": 0.9286,
+      "disagreements": 5,
+      "near": 11,
+      "gained": [],
+      "lost": []
+    },
+    "60": {
+      "hits": 17,
+      "top3": 21,
+      "mrr10": 0.9048,
+      "disagreements": 4,
+      "near": 10,
+      "gained": [
+        "N03",
+        "N08"
+      ],
+      "lost": [
+        "N02",
+        "N07",
+        "N14"
+      ]
+    },
+    "75": {
+      "hits": 16,
+      "top3": 21,
+      "mrr10": 0.873,
+      "disagreements": 3,
+      "near": 10,
+      "gained": [
+        "N03",
+        "N08"
+      ],
+      "lost": [
+        "C03",
+        "N02",
+        "N07",
+        "N14"
+      ]
+    },
+    "100": {
+      "hits": 16,
+      "top3": 21,
+      "mrr10": 0.873,
+      "disagreements": 3,
+      "near": 10,
+      "gained": [
+        "N03",
+        "N08"
+      ],
+      "lost": [
+        "C03",
+        "N02",
+        "N07",
+        "N14"
+      ]
+    }
+  }
+}
