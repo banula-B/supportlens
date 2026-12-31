@@ -1,7 +1,6 @@
 import re
 
 from rank_bm25 import BM25Okapi
-
 from main import DOCUMENTS_PATH, STOP_WORDS, load_documents
 
 

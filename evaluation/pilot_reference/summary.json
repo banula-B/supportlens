@@ -1,0 +1,78 @@
+{
+  "total": 29,
+  "excluded": 8,
+  "missing_top": 0,
+  "top_ties": 6,
+  "all": {
+    "n": 21,
+    "bm25": {
+      "hits": 16,
+      "recall5": 1,
+      "mrr10": 0.873015873015873,
+      "rrf_wins": 4,
+      "rrf_losses": 2,
+      "unchanged": 15
+    },
+    "semantic": {
+      "hits": 18,
+      "recall5": 1,
+      "mrr10": 0.9206349206349206,
+      "rrf_wins": 1,
+      "rrf_losses": 1,
+      "unchanged": 19
+    },
+    "rrf": {
+      "hits": 18,
+      "recall5": 1,
+      "mrr10": 0.9285714285714286
+    }
+  },
+  "disagreements": {
+    "n": 8,
+    "bm25": {
+      "hits": 3,
+      "recall5": 1,
+      "mrr10": 0.6666666666666666,
+      "rrf_wins": 4,
+      "rrf_losses": 2,
+      "unchanged": 2
+    },
+    "semantic": {
+      "hits": 5,
+      "recall5": 1,
+      "mrr10": 0.7916666666666666,
+      "rrf_wins": 1,
+      "rrf_losses": 1,
+      "unchanged": 6
+    },
+    "rrf": {
+      "hits": 5,
+      "recall5": 1,
+      "mrr10": 0.8125
+    }
+  },
+  "near": {
+    "n": 14,
+    "bm25": {
+      "hits": 10,
+      "recall5": 1,
+      "mrr10": 0.8452380952380952,
+      "rrf_wins": 3,
+      "rrf_losses": 2,
+      "unchanged": 9
+    },
+    "semantic": {
+      "hits": 11,
+      "recall5": 1,
+      "mrr10": 0.8809523809523809,
+      "rrf_wins": 1,
+      "rrf_losses": 1,
+      "unchanged": 12
+    },
+    "rrf": {
+      "hits": 11,
+      "recall5": 1,
+      "mrr10": 0.8928571428571429
+    }
+  }
+}

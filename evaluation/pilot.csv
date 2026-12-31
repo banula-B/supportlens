@@ -1,0 +1,30 @@
+id,kind,gold,distractor,question
+C01,control,doc-001,,Which email address should I enter to get a reset link?
+C02,control,doc-002,,Where should I check the queue name for stalled background jobs?
+C03,control,doc-003,,Which page has the Upload button?
+C04,control,doc-004,,What does AUTH-410 mean?
+C05,control,doc-005,,Who can unlock a locked account?
+C06,control,doc-006,,What does DOC-415 indicate?
+C07,control,doc-007,,What should I do with an oversized upload to resolve DOC-413?
+N01,near,doc-005,doc-001,I already reset my password but AUTH-423 remains. Who can help?
+N02,near,doc-004,doc-005,My account isn't locked. What does AUTH-410 on the email link indicate?
+N03,near,doc-007,doc-006,My document is already a PDF. What should I do about DOC-413?
+N04,near,doc-006,doc-007,My file is under 10 MB but DOC-415 appears. Will changing the extension work?
+N05,near,doc-001,doc-004,I haven't received an expired link. Which address do I enter for my first password reset?
+N06,near,doc-002,doc-003,My PDF uploaded successfully but background jobs stopped. What should the worker connect to?
+N07,near,doc-003,doc-006,I converted the document to TXT. Where do I click Upload now?
+N08,near,doc-005,doc-004,The reset link still works but repeated login failures locked me out. Will a new password unlock me?
+N09,near,doc-004,doc-001,I remember my password. Why does an old reset URL show AUTH-410?
+N10,near,doc-006,doc-003,I renamed my spreadsheet to PDF before upload. Is that enough to convert it?
+N11,near,doc-007,doc-003,The Documents page accepted my smaller TXT files. How do I fix DOC-413 on the big one?
+N12,near,doc-002,doc-005,Users can log in again but jobs are idle. Which queue setting should match?
+N13,near,doc-003,doc-007,Before uploading a 9 MB document where do I find the upload control?
+N14,near,doc-001,doc-005,My account isn't locked. I forgot my password. Which email should I use for recovery?
+A01,clarify,,,It expired. What should I do?
+A02,clarify,,,The upload failed. How do I fix it?
+A03,clarify,,,I can't get in. What next?
+U01,insufficient,,doc-005,How many attempts trigger AUTH-423?
+U02,insufficient,,doc-004,Is a password link valid for exactly one hour?
+U03,insufficient,,doc-003,How long are uploaded PDFs retained?
+U04,insufficient,,doc-002,How many workers can connect to Redis simultaneously?
+U05,insufficient,,doc-007,Is the 10 MB upload cap higher for paid users?
