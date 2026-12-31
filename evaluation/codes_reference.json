@@ -1,0 +1,686 @@
+{
+  "summary": {
+    "eligible": 21,
+    "excluded": 8,
+    "before": {
+      "hit_at_1": 18,
+      "hit_at_3": 21
+    },
+    "after": {
+      "hit_at_1": 19,
+      "hit_at_3": 21
+    },
+    "changed_top": [
+      "N03"
+    ]
+  },
+  "details": [
+    {
+      "id": "C01",
+      "gold": "doc-001",
+      "reason": "absent",
+      "before": [
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-002",
+        "doc-003",
+        "doc-007"
+      ],
+      "after": [
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-002",
+        "doc-003",
+        "doc-007"
+      ]
+    },
+    {
+      "id": "C02",
+      "gold": "doc-002",
+      "reason": "absent",
+      "before": [
+        "doc-002",
+        "doc-007",
+        "doc-003",
+        "doc-005",
+        "doc-006",
+        "doc-004",
+        "doc-001"
+      ],
+      "after": [
+        "doc-002",
+        "doc-007",
+        "doc-003",
+        "doc-005",
+        "doc-006",
+        "doc-004",
+        "doc-001"
+      ]
+    },
+    {
+      "id": "C03",
+      "gold": "doc-003",
+      "reason": "absent",
+      "before": [
+        "doc-003",
+        "doc-004",
+        "doc-006",
+        "doc-001",
+        "doc-007",
+        "doc-005",
+        "doc-002"
+      ],
+      "after": [
+        "doc-003",
+        "doc-004",
+        "doc-006",
+        "doc-001",
+        "doc-007",
+        "doc-005",
+        "doc-002"
+      ]
+    },
+    {
+      "id": "C04",
+      "gold": "doc-004",
+      "reason": "matched",
+      "before": [
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-001",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ],
+      "after": [
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-001",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ]
+    },
+    {
+      "id": "C05",
+      "gold": "doc-005",
+      "reason": "absent",
+      "before": [
+        "doc-005",
+        "doc-001",
+        "doc-004",
+        "doc-002",
+        "doc-007",
+        "doc-006",
+        "doc-003"
+      ],
+      "after": [
+        "doc-005",
+        "doc-001",
+        "doc-004",
+        "doc-002",
+        "doc-007",
+        "doc-006",
+        "doc-003"
+      ]
+    },
+    {
+      "id": "C06",
+      "gold": "doc-006",
+      "reason": "matched",
+      "before": [
+        "doc-006",
+        "doc-007",
+        "doc-004",
+        "doc-005",
+        "doc-003",
+        "doc-002",
+        "doc-001"
+      ],
+      "after": [
+        "doc-006",
+        "doc-007",
+        "doc-004",
+        "doc-005",
+        "doc-003",
+        "doc-002",
+        "doc-001"
+      ]
+    },
+    {
+      "id": "C07",
+      "gold": "doc-007",
+      "reason": "matched",
+      "before": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ],
+      "after": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ]
+    },
+    {
+      "id": "N01",
+      "gold": "doc-005",
+      "reason": "matched",
+      "before": [
+        "doc-005",
+        "doc-001",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ],
+      "after": [
+        "doc-005",
+        "doc-001",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ]
+    },
+    {
+      "id": "N02",
+      "gold": "doc-004",
+      "reason": "context",
+      "before": [
+        "doc-004",
+        "doc-005",
+        "doc-001",
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ],
+      "after": [
+        "doc-004",
+        "doc-005",
+        "doc-001",
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ]
+    },
+    {
+      "id": "N03",
+      "gold": "doc-007",
+      "reason": "matched",
+      "before": [
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ],
+      "after": [
+        "doc-007",
+        "doc-006",
+        "doc-003",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ]
+    },
+    {
+      "id": "N04",
+      "gold": "doc-006",
+      "reason": "matched",
+      "before": [
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ],
+      "after": [
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-005",
+        "doc-002",
+        "doc-001"
+      ]
+    },
+    {
+      "id": "N05",
+      "gold": "doc-001",
+      "reason": "absent",
+      "before": [
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-003",
+        "doc-002",
+        "doc-007"
+      ],
+      "after": [
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-006",
+        "doc-003",
+        "doc-002",
+        "doc-007"
+      ]
+    },
+    {
+      "id": "N06",
+      "gold": "doc-002",
+      "reason": "absent",
+      "before": [
+        "doc-002",
+        "doc-003",
+        "doc-006",
+        "doc-007",
+        "doc-005",
+        "doc-004",
+        "doc-001"
+      ],
+      "after": [
+        "doc-002",
+        "doc-003",
+        "doc-006",
+        "doc-007",
+        "doc-005",
+        "doc-004",
+        "doc-001"
+      ]
+    },
+    {
+      "id": "N07",
+      "gold": "doc-003",
+      "reason": "absent",
+      "before": [
+        "doc-003",
+        "doc-006",
+        "doc-007",
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-002"
+      ],
+      "after": [
+        "doc-003",
+        "doc-006",
+        "doc-007",
+        "doc-001",
+        "doc-004",
+        "doc-005",
+        "doc-002"
+      ]
+    },
+    {
+      "id": "N08",
+      "gold": "doc-005",
+      "reason": "absent",
+      "before": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ],
+      "after": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ]
+    },
+    {
+      "id": "N09",
+      "gold": "doc-004",
+      "reason": "context",
+      "before": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ],
+      "after": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ]
+    },
+    {
+      "id": "N10",
+      "gold": "doc-006",
+      "reason": "absent",
+      "before": [
+        "doc-006",
+        "doc-003",
+        "doc-002",
+        "doc-007",
+        "doc-001",
+        "doc-005",
+        "doc-004"
+      ],
+      "after": [
+        "doc-006",
+        "doc-003",
+        "doc-002",
+        "doc-007",
+        "doc-001",
+        "doc-005",
+        "doc-004"
+      ]
+    },
+    {
+      "id": "N11",
+      "gold": "doc-007",
+      "reason": "matched",
+      "before": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-002"
+      ],
+      "after": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-002"
+      ]
+    },
+    {
+      "id": "N12",
+      "gold": "doc-002",
+      "reason": "absent",
+      "before": [
+        "doc-002",
+        "doc-001",
+        "doc-006",
+        "doc-007",
+        "doc-005",
+        "doc-004",
+        "doc-003"
+      ],
+      "after": [
+        "doc-002",
+        "doc-001",
+        "doc-006",
+        "doc-007",
+        "doc-005",
+        "doc-004",
+        "doc-003"
+      ]
+    },
+    {
+      "id": "N13",
+      "gold": "doc-003",
+      "reason": "absent",
+      "before": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-002",
+        "doc-004",
+        "doc-001",
+        "doc-005"
+      ],
+      "after": [
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-002",
+        "doc-004",
+        "doc-001",
+        "doc-005"
+      ]
+    },
+    {
+      "id": "N14",
+      "gold": "doc-001",
+      "reason": "absent",
+      "before": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ],
+      "after": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-002"
+      ]
+    },
+    {
+      "id": "A01",
+      "gold": "",
+      "reason": "absent",
+      "before": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ],
+      "after": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-006",
+        "doc-007",
+        "doc-002",
+        "doc-003"
+      ]
+    },
+    {
+      "id": "A02",
+      "gold": "",
+      "reason": "absent",
+      "before": [
+        "doc-005",
+        "doc-003",
+        "doc-006",
+        "doc-007",
+        "doc-001",
+        "doc-004",
+        "doc-002"
+      ],
+      "after": [
+        "doc-005",
+        "doc-003",
+        "doc-006",
+        "doc-007",
+        "doc-001",
+        "doc-004",
+        "doc-002"
+      ]
+    },
+    {
+      "id": "A03",
+      "gold": "",
+      "reason": "absent",
+      "before": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-007",
+        "doc-002",
+        "doc-006",
+        "doc-003"
+      ],
+      "after": [
+        "doc-001",
+        "doc-005",
+        "doc-004",
+        "doc-007",
+        "doc-002",
+        "doc-006",
+        "doc-003"
+      ]
+    },
+    {
+      "id": "U01",
+      "gold": "",
+      "reason": "matched",
+      "before": [
+        "doc-005",
+        "doc-004",
+        "doc-007",
+        "doc-001",
+        "doc-006",
+        "doc-002",
+        "doc-003"
+      ],
+      "after": [
+        "doc-005",
+        "doc-004",
+        "doc-007",
+        "doc-001",
+        "doc-006",
+        "doc-002",
+        "doc-003"
+      ]
+    },
+    {
+      "id": "U02",
+      "gold": "",
+      "reason": "absent",
+      "before": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-002"
+      ],
+      "after": [
+        "doc-004",
+        "doc-001",
+        "doc-005",
+        "doc-007",
+        "doc-003",
+        "doc-006",
+        "doc-002"
+      ]
+    },
+    {
+      "id": "U03",
+      "gold": "",
+      "reason": "absent",
+      "before": [
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-002",
+        "doc-005",
+        "doc-001"
+      ],
+      "after": [
+        "doc-006",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-002",
+        "doc-005",
+        "doc-001"
+      ]
+    },
+    {
+      "id": "U04",
+      "gold": "",
+      "reason": "absent",
+      "before": [
+        "doc-002",
+        "doc-005",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-001",
+        "doc-006"
+      ],
+      "after": [
+        "doc-002",
+        "doc-005",
+        "doc-007",
+        "doc-003",
+        "doc-004",
+        "doc-001",
+        "doc-006"
+      ]
+    },
+    {
+      "id": "U05",
+      "gold": "",
+      "reason": "absent",
+      "before": [
+        "doc-003",
+        "doc-007",
+        "doc-006",
+        "doc-005",
+        "doc-004",
+        "doc-002",
+        "doc-001"
+      ],
+      "after": [
+        "doc-003",
+        "doc-007",
+        "doc-006",
+        "doc-005",
+        "doc-004",
+        "doc-002",
+        "doc-001"
+      ]
+    }
+  ]
+}
